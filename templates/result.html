@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>解析結果</title>
+</head>
+<body>
+
+<h2>自動検出結果</h2>
+
+<pre>
+停止①: {{ result.stop1[0] | round(2) }}〜{{ result.stop1[1] | round(2) }} s
+投げ下ろし: {{ result.throw[0] | round(2) }}〜{{ result.throw[1] | round(2) }} s
+スリープ: {{ result.sleep[0] | round(2) }}〜{{ result.sleep[1] | round(2) }} s
+キャッチ: {{ result.catch[0] | round(2) }}〜{{ result.catch[1] | round(2) }} s
+停止②: {{ result.stop2[0] | round(2) }}〜{{ result.stop2[1] | round(2) }} s
+スリープ時間: {{ result.sleep_duration | round(2) }} s
+投げ下ろし最大ノルム: {{ result.throw_max | round(2) }} m/s²
+</pre>
+
+<img src="/static/result.png" width="800">
+
+<br><br>
+<a href="/">戻る</a>
+
+</body>
+</html>

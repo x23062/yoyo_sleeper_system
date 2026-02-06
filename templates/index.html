@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>センサ解析</title>
+</head>
+<body>
+    <h2>加速度＋ジャイロ解析</h2>
+
+    <form action="/analyze" method="post" enctype="multipart/form-data">
+        加速度CSV:
+        <input type="file" name="acc_file" required><br><br>
+
+        ジャイロCSV:
+        <input type="file" name="gyro_file" required><br><br>
+
+        <input type="submit" value="解析開始">
+    </form>
+</body>
+</html>
